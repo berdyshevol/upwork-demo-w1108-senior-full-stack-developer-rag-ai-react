@@ -1,5 +1,10 @@
 # KnowledgeChat — RAG Chatbot Demo
 
+## Live demo
+
+https://upwork-demo-w1108-senior-full-stack.vercel.app
+
+
 A grounded, source-cited RAG chatbot for a fictional company, **Acme SaaS**. Built to demonstrate a production-shaped retrieval-augmented chat experience in Next.js: streaming answers, cited knowledge-base snippets, in-session conversation memory, and a graceful fallback when no LLM key is present.
 
 ## What this demonstrates
