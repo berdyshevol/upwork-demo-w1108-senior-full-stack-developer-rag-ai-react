@@ -1,0 +1,62 @@
+[
+  {
+    "id": "pricing-plans",
+    "title": "Pricing Plans",
+    "text": "Acme SaaS costs depend on the plan: Starter is $29/month for up to 5 team members, Growth is $99/month for up to 25 team members with advanced analytics, and Enterprise offers custom pricing for unlimited seats, dedicated support, and a signed SLA."
+  },
+  {
+    "id": "pricing-trial",
+    "title": "Free Trial",
+    "text": "Every new Acme SaaS account starts with a 14-day free trial on the Growth plan, no credit card required. You can upgrade, downgrade, or cancel at any time from the billing settings page."
+  },
+  {
+    "id": "pricing-enterprise",
+    "title": "Enterprise & Custom Pricing",
+    "text": "Enterprise customers get volume discounts starting at 50 seats, annual invoicing, a dedicated customer success manager, and custom contract terms negotiated directly with our sales team."
+  },
+  {
+    "id": "refund-policy",
+    "title": "Refund Policy",
+    "text": "Acme SaaS offers a 30-day money-back guarantee on all paid plans. If you are not satisfied within your first 30 days, contact support for a full refund, no questions asked."
+  },
+  {
+    "id": "refund-timing",
+    "title": "Refund Processing Time",
+    "text": "Approved refunds are issued to your original payment method and typically take 5-7 business days to appear on your statement, depending on your bank or card issuer. Refund requests are usually approved within 24 hours."
+  },
+  {
+    "id": "refund-exceptions",
+    "title": "Refund Exceptions",
+    "text": "Refunds are not available for Enterprise annual contracts after the first 30 days, or for usage-based add-on charges that have already been consumed, such as extra API calls."
+  },
+  {
+    "id": "security-compliance",
+    "title": "Security & Compliance",
+    "text": "Acme SaaS is SOC 2 Type II certified and encrypts all customer data at rest with AES-256 and in transit with TLS 1.3. We undergo annual third-party penetration testing."
+  },
+  {
+    "id": "security-residency",
+    "title": "Data Residency",
+    "text": "Customer data is stored in AWS data centers in the United States by default; Enterprise customers can request EU data residency to meet GDPR requirements."
+  },
+  {
+    "id": "security-access",
+    "title": "Access Control & SSO",
+    "text": "Acme SaaS supports SAML-based single sign-on, SCIM user provisioning, and role-based access control so admins can restrict who can view billing, export data, or manage integrations."
+  },
+  {
+    "id": "onboarding-kickoff",
+    "title": "Onboarding Kickoff",
+    "text": "New Growth and Enterprise customers get a 30-minute kickoff call with an onboarding specialist within the first week to configure workspaces, invite teammates, and import existing data."
+  },
+  {
+    "id": "onboarding-integrations",
+    "title": "Integrations & API Keys",
+    "text": "Onboarding includes generating your first API key from Settings, Developer, connecting Slack or Microsoft Teams notifications, and enabling any of our 40+ pre-built integrations."
+  },
+  {
+    "id": "onboarding-support",
+    "title": "Support Channels",
+    "text": "During onboarding and beyond, support is available via live chat and email on every plan, with a dedicated Slack channel and 1-hour response SLA for Enterprise customers."
+  }
+]

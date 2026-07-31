@@ -1,0 +1,37 @@
+[
+  {
+    "id": "refund-policy",
+    "question": "What is your refund policy?",
+    "keywords": ["refund", "policy", "money", "back", "guarantee"],
+    "answer": "Acme SaaS offers a 30-day money-back guarantee on every paid plan. If you're not satisfied within your first 30 days, contact support and we'll issue a full refund, no questions asked.",
+    "sourceIds": ["refund-policy", "refund-exceptions"]
+  },
+  {
+    "id": "refund-timing",
+    "question": "And how long does it take?",
+    "keywords": ["refund", "long", "take", "days", "when", "timing", "process", "processing"],
+    "answer": "Once your refund is approved, which usually happens within 24 hours, the money is sent back to your original payment method. It typically takes 5-7 business days to show up on your statement, depending on your bank.",
+    "sourceIds": ["refund-timing"]
+  },
+  {
+    "id": "pricing",
+    "question": "How much does Acme SaaS cost?",
+    "keywords": ["cost", "price", "pricing", "much", "plan", "plans"],
+    "answer": "Acme SaaS has three plans: Starter at $29/month for up to 5 seats, Growth at $99/month for up to 25 seats with advanced analytics, and Enterprise with custom pricing for unlimited seats and a dedicated success manager. Every account starts with a 14-day free trial on Growth, no card required.",
+    "sourceIds": ["pricing-plans", "pricing-trial"]
+  },
+  {
+    "id": "security",
+    "question": "Is my data secure with Acme SaaS?",
+    "keywords": ["secure", "security", "data", "encrypt", "compliance", "soc"],
+    "answer": "Yes. Acme SaaS is SOC 2 Type II certified, encrypts data at rest with AES-256 and in transit with TLS 1.3, and undergoes annual third-party penetration testing. Enterprise customers can also request EU data residency for GDPR.",
+    "sourceIds": ["security-compliance", "security-residency"]
+  },
+  {
+    "id": "onboarding",
+    "question": "How do I get started with onboarding?",
+    "keywords": ["onboarding", "started", "start", "kickoff", "setup", "begin"],
+    "answer": "Growth and Enterprise customers get a 30-minute kickoff call in the first week to set up workspaces and import data. From there, you'll generate an API key under Settings, Developer, and can connect Slack or Teams notifications.",
+    "sourceIds": ["onboarding-kickoff", "onboarding-integrations"]
+  }
+]
